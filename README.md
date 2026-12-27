@@ -12,7 +12,7 @@ pull request → health check → lint + type check + tests → merge to main �
                                              sentiment-api-gitops → ArgoCD → Kubernetes (canary)
 ```
 
-The Kubernetes side is in [sentiment-api-gitops](https://github.com/marwanahmedaly/sentiment-api-gitops).
+The Kubernetes side is in [sentiment-api-gitops](https://github.com/marwanahmedaly/sentiment-api-gitops). The second part of the project, with an LLM, is in [sentiment-llm-mlops](https://github.com/marwanahmedaly/sentiment-llm-mlops).
 
 ## The pipeline
 
@@ -75,4 +75,4 @@ pytest
 | Mohamed Othman | Tests, Prometheus metrics, ServiceMonitor |
 | Aya Abdelmonem | Dockerfile, Grafana dashboard |
 
-We reviewed each other's work through pull requests on the course's Gitea server. The commit history stayed there, so the history here does not show who wrote what.
+The app started from the course's starter code. We reviewed each other's work through pull requests on the course's Gitea server. The commit history stayed there, so the history here does not show who wrote what.
